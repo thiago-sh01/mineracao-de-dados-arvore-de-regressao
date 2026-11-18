@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+# O modelo (modelo/modelo_arvore.joblib) DEVE ir para o repositório: o site depende dele.

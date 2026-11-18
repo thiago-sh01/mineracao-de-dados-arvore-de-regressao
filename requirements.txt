@@ -1,0 +1,7 @@
+# Versão do scikit-learn travada: o modelo .joblib só abre com a mesma versão usada no treino.
+scikit-learn==1.9.1
+streamlit>=1.45
+pandas>=2.2
+numpy>=2.0
+joblib>=1.4
+matplotlib>=3.9
