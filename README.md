@@ -4,7 +4,7 @@ Site que estima o **preço de venda de um imóvel em Itabuna-BA** a partir de **
 
 Trabalho de Mineração de Dados — UNEX · Tema 4: Estimador de preço de imóvel.
 
-**Site:** _[cole aqui o link do Streamlit Cloud]_
+**Site:** _(https://mineracao-de-dados-arvore-de-regressao-gnlyngzsdw6xsgkm4hwyya.streamlit.app)_
 
 ---
 
@@ -128,5 +128,5 @@ Nenhuma senha, chave ou dado pessoal está no repositório.
 
 | Integrante | Tarefas |
 |---|---|
-| Thiago Sanches Hohlenwerger | _[preencher]_ |
-| _[nome]_ | _[preencher]_ |
+| Eveny Castro DE Almeida| _[preencher]_ |
+| Thiago Sanches Hohlenwerger  | _[preencher]_ |
