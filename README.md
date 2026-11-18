@@ -128,5 +128,5 @@ Nenhuma senha, chave ou dado pessoal está no repositório.
 
 | Integrante | Tarefas |
 |---|---|
-| Eveny Castro DE Almeida| _[preencher]_ |
+| Eveny Castro de Almeida| _[preencher]_ |
 | Thiago Sanches Hohlenwerger  | _[preencher]_ |
