@@ -4,7 +4,9 @@ Site que estima o **preço de venda de um imóvel em Itabuna-BA** a partir de **
 
 Trabalho de Mineração de Dados — UNEX · Tema 4: Estimador de preço de imóvel.
 
-**Site:** _(https://mineracao-de-dados-arvore-de-regressao-gnlyngzsdw6xsgkm4hwyya.streamlit.app)_
+**Site:** [mineracao-de-dados-arvore-de-regressao-gnlyngzsdw6xsgkm4hwyya.streamlit.app](https://mineracao-de-dados-arvore-de-regressao-gnlyngzsdw6xsgkm4hwyya.streamlit.app)
+
+**Dupla:** Eveny Castro de Almeida e Thiago Sanches Hohlenwerger
 
 ---
 
@@ -39,6 +41,7 @@ Python testado: **3.13** (precisa ser 3.12 ou mais novo).
 ├── gerar_dados.py          # script que gera o dataset simulado
 ├── dados/imoveis_itabuna.csv
 ├── modelo/modelo_arvore.joblib   # modelo treinado (o site só carrega, não treina a cada acesso)
+├── .streamlit/config.toml  # tema do site: cores e fontes
 └── requirements.txt
 ```
 
@@ -115,12 +118,16 @@ A árvore erra 69% menos que o baseline.
 - O preço muda em degraus (imóveis na mesma folha recebem o mesmo valor) e pode cair um pouco entre folhas vizinhas.
 - Só considera área, quartos e bairro (sem vagas, conservação, tipo de imóvel etc.).
 - Erro maior em imóveis caros: o RMSE (R$ 75.588) é bem maior que o MAE.
+- A limpeza deixou passar um erro de digitação (54 m² registrado como 540 m²), porque ficou abaixo do limite de 600 m². Um filtro de área por quarto pegaria esse caso.
 
 ## Uso de IA
 
 - **Ferramenta:** Claude (Anthropic).
-- **Para quê:** gerar a primeira versão do script de simulação, do `modelo.py`, do notebook, do site e deste README.
-- **O que a dupla fez:** _[descrevam aqui o que vocês revisaram, alteraram e testaram]_
+- **Para quê:** gerar a primeira versão do script de simulação, do `modelo.py`, do notebook, do site e da interface, deste README, do relatório e dos slides da apresentação.
+- **O que a dupla fez com o que a IA gerou:**
+  - **Eveny Castro de Almeida:** revisou as regras do script de simulação e a preparação dos dados, rodou o notebook de treino, conferiu as métricas e a faixa de erro e revisou o relatório.
+  - **Thiago Sanches Hohlenwerger:** revisou e testou o site (formulário, validação das entradas, upload de CSV e avisos), publicou no Streamlit Community Cloud, organizou o repositório no GitHub e ajustou a interface e este README.
+  - **Os dois:** estudaram o código para explicar as escolhas e testaram as alterações ao vivo, como mudar `max_depth` e `min_samples_leaf` e re-treinar o modelo.
 
 Nenhuma senha, chave ou dado pessoal está no repositório.
 
@@ -128,5 +135,7 @@ Nenhuma senha, chave ou dado pessoal está no repositório.
 
 | Integrante | Tarefas |
 |---|---|
-| Eveny Castro de Almeida| _[preencher]_ |
-| Thiago Sanches Hohlenwerger  | _[preencher]_ |
+| Eveny Castro de Almeida | Dados simulados e suas regras (`gerar_dados.py`); preparação dos dados (limpeza, valores ausentes, one-hot); treino e avaliação no notebook (GridSearch, métricas, faixa de erro); relatório e análise das limitações |
+| Thiago Sanches Hohlenwerger | Site em Streamlit (`app.py`): formulário, validação das entradas, upload de CSV e interface; repositório no GitHub e publicação no Streamlit Community Cloud; README; testes do site e demonstração ao vivo |
+
+Em conjunto: revisão do código, conferência dos resultados e ensaio da apresentação.
