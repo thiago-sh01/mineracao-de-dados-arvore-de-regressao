@@ -138,6 +138,10 @@ ol.caminho li.folha {{ font-weight: 600; }}
 
 .rodape {{ border-top: 1px solid {LINHA}; margin-top: 48px; padding: 22px 0 8px; color: {SUAVE}; font-size: 0.88rem; line-height: 1.6; }}
 
+@media (max-width: 1100px) {{
+  .hero {{ background-image: none; }}
+}}
+
 @media (max-width: 760px) {{
   .hero {{ padding: 30px 24px; }}
   .hero h1 {{ font-size: 2.3rem; }}
