@@ -1,0 +1,16 @@
+# Aparência do site. Cores e fontes usadas por todos os componentes do Streamlit.
+[theme]
+base = "light"
+primaryColor = "#0A7D55"              # esmeralda: botões, abas, foco
+backgroundColor = "#F3F6F4"           # fundo
+secondaryBackgroundColor = "#FFFFFF"  # fundo dos campos
+textColor = "#10221B"
+borderColor = "#D5E0DA"
+linkColor = "#0A7D55"
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
+headingFont = "'Bricolage Grotesque':https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500..800&display=swap"
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+baseRadius = "10px"
+buttonRadius = "10px"
+showWidgetBorder = true
+chartCategoricalColors = ["#0A7D55", "#F2A900", "#0C3B2E", "#D6336C"]
